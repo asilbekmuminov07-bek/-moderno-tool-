@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moderno Tool</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            background: rgb(33, 60, 76);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .profile-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            border: 4px solid white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-icon i {
+            font-size: 2.5rem;
+            color: rgb(245, 240, 240);
+        }
+
+        .profile-name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #f6efef;
+            margin-bottom: 5px;
+        }
+
+        .profile-title {
+            color: #ede8e8;
+            font-size: 1rem;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .profile-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+        }
+
+        .tagline {
+            color: #f1e5e5;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .social-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            color: white;
+            font-size: 1.7rem;
+            text-decoration: none;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .social-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(251, 247, 254, 0.681);
+        }
+
+        .telegram {
+            background: #0088cc;
+        }
+
+        .instagram {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+        }
+
+        .personal {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .username {
+            margin-top: 8px;
+            font-size: 0.85rem;
+            color: #f9f2f2;
+            font-weight: 500;
+        }
+
+        .features {
+            text-align: left;
+            margin-top: 30px;
+            color: rgba(249, 244, 244, 0.733);
+        }
+
+        .feature {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 12px;
+            border-radius: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .feature:hover {
+            background: #99bff6ba;
+        }
+
+        .feature i {
+            font-size: 1.2rem;
+            margin-right: 15px;
+            color: #3e5cdf;
+            width: 25px;
+        }
+        .phone-link {
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            align-items: center;
+            margin-left: 0px;
+        }
+
+        .phone-link:hover {
+            color: #667eea;
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #8e87e3;
+            font-size: 0.9rem;
+        }
+        /* Telefonlar uchun qo'shimcha optimallashtirish */
+@media screen and (max-width: 480px) {
+    .container {
+        padding: 25px 20px;
+        margin: 15px;
+        border-radius: 15px;
+    }
+    
+    .social-links {
+        gap: 15px;
+    }
+    
+    .social-link {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+    
+    .logo {
+        font-size: 2rem;
+    }
+    
+    .profile-icon {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .feature {
+        padding: 10px;
+        font-size: 0.95rem;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Shaxsiy profil qismi -->
+        <!-- Profile section ni shunday o'zgartiring -->
+<div class="profile-section">
+    <div class="profile-icon">
+        <img src="moderno.jpg" alt="Bek" class="profile-image">
+    </div>
+    <div class="profile-name">To'lqunov Jasur Davronovich</div>
+</div>
+
+        <h1 class="logo">Moderno Tool</h1>
+        <p class="tagline">Zamonaviy vositalar to'plami</p>
+        
+        <div class="social-links">
+            <div class="social-item">
+                <a href="https://t.me/modernotool" class="social-link telegram" target="_blank">
+                    <i class="fab fa-telegram"></i>
+                </a>
+                <div class="username">Telegram</div>
+            </div>
+            
+            <div class="social-item">
+                <a href="https://instagram.com/moderno_tool" class="social-link instagram" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <div class="username">Instagram</div>
+            </div>
+
+            <div class="social-item">
+                <a href="https://t.me/jerseyll" class="social-link personal">
+                    <i class="fas fa-user"></i>
+                </a>
+                <div class="username">Shaxsiy</div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-bolt"></i>
+                <span>Tez va samarali vositalar</span>
+            </div>
+            <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <span>Ishonchli va xavfsiz</span>
+            </div>
+            <div class="feature">
+                <i class="fas fa-sync"></i>
+                <span>Doimiy yangilanishlar</span>
+            </div>
+            <div class="feature">
+                <a href="tel:+998971046414" class="phone-link"></a>
+                    <i class="fas fa-headset"></i>
+                      <span>Qo'llab-quvvatlash</span>
+            </div>
+        </div>
+
+        <div class="footer">
+            &copy; 2024 Moderno Tool. Barcha huquqlar himoyalangan.
+        </div>
+    </div>
+</body>
+</html>
